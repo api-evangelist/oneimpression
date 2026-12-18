@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Oneimpression is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+One Impression is building agentic infrastructure for the world’s 100 million+ content creators, partnering with over 1,000 global brands. Backed by $10M in funding led by Krafton, the company provides tools that enable creators to monetize, distribute, and manage their digital assets at scale. Their platform integrates AI-driven analytics, automated publishing workflows, and a marketplace for brand collaborations, aiming to empower creators to focus on content while the infrastructure handles distribution, rights management, and revenue optimization.
 
-**Areas:** Company
+**Areas:** Company · Creator · Infrastructure · AI · Marketplace
 
 ## Oneimpression on APIs.io
 
@@ -86,29 +86,30 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/oneimpression)
+- [Website](https://oneimpression.io)
+- [Documentation](https://help.oneimpression.io/)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-17
+**Kin Score 4.5** — minimal · rubric 0.30.0 · scored 2026-12-17
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
+| Developer ergonomics | 9.5 |
 | Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
